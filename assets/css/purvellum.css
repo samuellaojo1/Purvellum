@@ -1,0 +1,38 @@
+/* Purvellum Palette
+   Orchid Whisper: #CB438B
+   Crimson Velvet: #BF3556
+   Mossy Stone:    #6C6A43
+   Mulberry Shadow:#4D3449
+   Pearl Tint:     #FFF0D2
+*/
+
+:root{
+  --orchid:#CB438B;
+  --crimson:#BF3556;
+  --moss:#6C6A43;
+  --mulberry:#4D3449;
+  --pearl:#FFF0D2;
+  --ink:#1b1b1b;
+  --paper:#fbf7f0;
+  --grid:1200px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.container{width:min(var(--grid),92%);margin-inline:auto}
+header.site{position:sticky;top:0;z-index:50;background:var(--pearl);border-bottom:1px solid #ddd}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+.brand{font-family:'Playfair Display',serif;font-weight:700}
+.brand em{color:var(--orchid);font-style:italic}
+.links{display:flex;gap:1rem}
+.cta{background:var(--mulberry);color:#fff;padding:.4rem .8rem;border-radius:999px}
+.section{padding-block:2.5rem;border-top:1px solid #eee}
+h1,h2,h3{font-family:'Playfair Display',serif}
+.grid{display:grid;gap:1rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #ddd;border-radius:12px;overflow:hidden}
+.card .cover{aspect-ratio:16/10;background:linear-gradient(135deg,var(--orchid),var(--crimson))}
+.card .copy{padding:1rem}
+footer.site{background:var(--mulberry);color:#fff;margin-top:2rem;padding:2rem 0}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+@media(max-width:800px){.grid.cols-3{grid-template-columns:1fr}}
